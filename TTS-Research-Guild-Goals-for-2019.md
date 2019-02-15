@@ -1,5 +1,5 @@
 
-## Objective 1: Help guild members engage in reflective practice
+## Goal 1: Help guild members engage in reflective practice
 
 To do this, we might
 
@@ -8,10 +8,10 @@ To do this, we might
 - Help members gauge their own level of research proficiency and lead discussions on areas where they feel particularly strong. Identify shared professional development goals and suggest training opportunities
 - Document members’ tacit knowledge (e.g., practice-related insights, lessons learned through critique groups)
 - Create a sign-up form and/or schedule chats with members to share what they’re up to (with regard to research) with the guild. 
-- Invite outside experts to describe alternative approaches to our practices
+- Invite outside experts to describe alternative approaches
 
 
-## Objective 2: Increase the visibility of, and help inform, TTS’s research practices 
+## Goal 2: Increase the visibility of, and help inform, TTS’s research practices 
 
 To do this, we might:
 
@@ -21,7 +21,7 @@ To do this, we might:
 - Develop yes-no questions, a checklist, etc. we can present before, during (formative assessments) and after our engagements (summative assessments) to determine if user needs are being identified and incorporated into design decision making.
 
 
-## Objective 3: Help members create project environments conducive to research 
+## Goal 3: Help members create project environments conducive to research 
 
 To do this, we might
 
